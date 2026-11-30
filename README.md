@@ -1,4 +1,4 @@
-# Assignment 01 — Chatbot
+# Chatbot
 
 ## Requirements
 
